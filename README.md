@@ -1,5 +1,8 @@
 # RDU Daily Normal Highs
 
+This code supports the WRAL story
+[Summer heat and Earth's distance from the Sun](https://www.wral.com/weather/summer-heat-and-earths-distance-from-sun-june-2026/).
+
 Plots RDU (Raleigh-Durham International Airport) daily normal high
 temperatures, fetched live from NOAA NCEI's Climate Normals API (the same
 data published at [weather.gov/rah/rdudailynormals](https://www.weather.gov/rah/rdudailynormals)).
